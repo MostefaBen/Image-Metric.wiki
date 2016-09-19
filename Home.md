@@ -1,1 +1,1 @@
- # Java application for measure the quality of an image.
+#  Java application for measure the quality of an image
