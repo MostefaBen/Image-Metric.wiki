@@ -3,7 +3,7 @@
 
 # Installation and Usage
     1. Install Java compiler
-    2. Import the _Image-Metric_ project
+    2. Import the _Image Metric_ project
     3. Run this project
 
 
